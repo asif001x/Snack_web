@@ -1,0 +1,14 @@
+{
+  "name": "neon-snake",
+  "version": "1.0.0",
+  "description": "Neon Snake web game structured with separate frontend and backend folders",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "test": "node tests/runTests.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

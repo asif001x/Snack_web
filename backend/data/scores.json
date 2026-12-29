@@ -1,0 +1,39 @@
+{
+  "highScores": {
+    "easy": 70,
+    "medium": 0,
+    "hard": 8
+  },
+  "leaderboards": {
+    "easy": [
+      {
+        "playerName": "Player",
+        "score": 70,
+        "date": "2026-12-28T17:57:26.878Z"
+      },
+      {
+        "playerName": "Player",
+        "score": 3,
+        "date": "2026-12-28T17:53:32.457Z"
+      }
+    ],
+    "medium": [],
+    "hard": [
+      {
+        "playerName": "Player",
+        "score": 8,
+        "date": "2026-12-28T17:54:00.221Z"
+      },
+      {
+        "playerName": "Player",
+        "score": 1,
+        "date": "2026-12-28T17:53:46.162Z"
+      },
+      {
+        "playerName": "Player",
+        "score": 1,
+        "date": "2026-12-28T17:53:50.185Z"
+      }
+    ]
+  }
+}

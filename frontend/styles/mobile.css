@@ -1,0 +1,112 @@
+/* Mobile on-screen D-pad, compact viewport tweaks, and reduced-motion accessibility */
+.mobile-controls {
+  display: none;
+  width: 100%;
+  max-width: 260px;
+  flex-shrink: 0;
+  padding: 6px 10px;
+  border-radius: var(--radius-lg);
+  touch-action: none;
+}
+
+.dpad-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 46px);
+  gap: 8px;
+}
+
+.dpad-btn {
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(15, 25, 52, 0.7);
+  color: var(--text-main);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: none;
+  transition: transform 90ms ease, background 120ms ease, border-color 120ms ease, box-shadow 120ms ease;
+}
+
+.dpad-btn svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dpad-btn:active,
+.dpad-btn.pressed {
+  transform: scale(0.92);
+  background: rgba(34, 255, 170, 0.24);
+  border-color: var(--neon-mint);
+  color: var(--neon-mint);
+  box-shadow: 0 0 16px rgba(34, 255, 170, 0.35);
+}
+
+.dpad-up { grid-column: 2; grid-row: 1; }
+.dpad-left { grid-column: 1; grid-row: 2; }
+.dpad-down { grid-column: 2; grid-row: 2; }
+.dpad-right { grid-column: 3; grid-row: 2; }
+
+@media (max-width: 820px), (hover: none) and (pointer: coarse) {
+  .mobile-controls {
+    display: block;
+  }
+}
+
+@media (max-width: 560px) {
+  .brand-title,
+  .sync-badge {
+    display: none;
+  }
+  .stat-pill {
+    min-width: 56px;
+    padding: 4px 8px;
+  }
+  .stat-pill.speed-pill {
+    display: none;
+  }
+  .hud {
+    padding: 8px 10px;
+  }
+  .modal-subtitle {
+    font-size: 0.76rem;
+  }
+  .summary-box {
+    padding: 6px;
+  }
+  .summary-box .stat-value {
+    font-size: 1.15rem;
+  }
+  .btn {
+    padding: 9px 14px;
+    font-size: 0.84rem;
+  }
+  .controls-hint {
+    font-size: 0.65rem;
+  }
+}
+
+/* Respect user reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .ambient-orb {
+    animation: none;
+  }
+  .overlay,
+  .modal-card,
+  .stat-value,
+  .btn,
+  .icon-btn,
+  .diff-btn,
+  .dpad-btn {
+    transition-duration: 0.01ms !important;
+  }
+  .modal-card {
+    transform: none !important;
+  }
+}

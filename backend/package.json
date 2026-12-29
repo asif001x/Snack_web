@@ -1,0 +1,13 @@
+{
+  "name": "neon-snake-backend",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js backend API and static server for Neon Snake",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
